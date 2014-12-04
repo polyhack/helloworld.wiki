@@ -1,8 +1,32 @@
 **Melbourne, Australia:**
 * SomeoneWeird
+* nicholasf
+* Curia
+* pomke
+* vacri
+* deoxxa
+* [Neurotic]
+* aussiegeek
+* eugeneware
+* Oly
+* sporto
+* wolfeidau
+* rflot
+
+**NSW, Australia:**
+* rvagg
+
+**Canberra, Australia:**
+* MrTiggr
 
 **Sydney, Australia:**
 * JedWatson
 
 **Brisbane, Australia:**
 * michaelrhodes
+
+**Vietnam:**
+* blackdog
+
+**Singapore:**
+* timoxely
