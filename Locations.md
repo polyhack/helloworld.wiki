@@ -21,6 +21,7 @@
 
 **Sydney, Australia:**
 * JedWatson
+* thepatrick
 
 **Brisbane, Australia:**
 * michaelrhodes
