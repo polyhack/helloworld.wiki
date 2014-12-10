@@ -24,6 +24,7 @@
 **Sydney, Australia:**
 * JedWatson
 * thepatrick
+* DamonOehlman
 
 **Brisbane, Australia:**
 * michaelrhodes
@@ -32,4 +33,4 @@
 * blackdog
 
 **Singapore:**
-* timoxely
+* timoxley
